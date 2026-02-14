@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="headdb">
+        <div class="logo">
+    <img src="cartoon.webp" width="120">
+        <h3>GreyAtom Logistics Pvt. Ltd.</h3>
+        </div>
+        <h2>DELIVERY EXCEPTION DASHBOARD</h2>
+    </header>
+    <div class="container">
+    <div id="con1">
+    <form action="" id="exceptionform">
+        <h3 id="formheader">DELIVERY EXCEPTION FORM</h3>
+        <label for="deliveryid">Delivery ID:</label>
+            <input type="text" id="deliveryid" placeholder="Enter delivery id" required>
+
+        <label for="customername">Customer Name:</label>
+        <input type="text" id="customername" placeholder="Enter customer name" required>
+
+        <label for="issuetype">Issue Type:</label>
+            <select id="issuetype" required>
+                <option value="">-- Select Issue --</option>
+                <option>Address Not Found</option>
+                <option>Customer Not Available</option>
+                <option>Payment Issue</option>
+                <option>Package Damaged</option>
+                <option>Other</option>
+            </select>
+        
+        <label for="priority">Priority: 
+            <input type="radio" name="priority" value="Low" required>Low
+            <input type="radio" name="priority" value="Medium" required>Medium
+            <input type="radio" name="priority" value="High">High
+       </label>
+
+        <label for="notes">Notes:</label>
+            <textarea id="notes"></textarea>
+        
+        <input type="submit" value="submit" id="submitbtn">
+
+    </form>
+    </div>
+    <div id="con2">
+
+        <h3 id="fiterheader">FILTER SECTION</h3>
+
+        <label for="filterissuetype">Filter By Issue Type:</label>
+            <select id="filterissuetype">
+                <option value="">-- Select Issue --</option>
+                <option>Address Not Found</option>
+                <option>Customer Not Available</option>
+                <option>Payment Issue</option>
+                <option>Package Damaged</option>
+                <option>Other</option>
+            </select>
+
+        <label for="filterstatus">Filter By Status: </label>
+            <select id="filterstatus">
+                <option value="">-- Select Issue --</option>
+                <option>Open</option>
+                <option>Resolved</option>
+                <option>All</option>
+            </select>
+    </div>
+    <div id="con3">
+        <h3 id="dashboardtable">EXCEPTIONS DASHBOARD TABLE</h3>
+        <table id="table">
+            <thead>
+                <tr>
+                    <th>Delivery Id</th>
+                    <th>Customer Name</th>
+                    <th>Issue Type</th>
+                    <th>Notes</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th id="act">Actions</th>
+                </tr>
+            </thead>
+               <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+    <div id="con4">
+        <p><span id="openCount">Open count:</span></p>
+        <p><span id="resolvedCount">Resolved count:</span></p>
+    </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
